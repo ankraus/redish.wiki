@@ -10,7 +10,8 @@
 mobile, tablet, desktop, all touch/click
 
 ## breakpoints
-
+| Breakpoint name | size requirement |
+| - | - |
 | breakpoint-small | min 280px
 | breakpoint-medium | min 768px
 | breakpoint-large | min 1024px

@@ -22,3 +22,11 @@ Select a competitor, start playing. Type a word and submit. Now it is the other 
 | - | - | - | - |
 | 1-x | text based | live | idea
 
+## Users
+
+Users log into redish with email and password. They need to choose a username.
+
+<details>
+  <summary>Optional</summary>
+  Suggest usernames from api to user.
+</details>

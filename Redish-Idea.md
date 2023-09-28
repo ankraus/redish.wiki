@@ -32,3 +32,29 @@ Users log into redish with email and password. They need to choose a username.
   <summary>Optional</summary>
   Suggest usernames from api to user.
 </details>
+
+# Feature set
+
+## 1 - Game redish worm
+
+[redish worm](#redish-worm)
+
+## 2 - Notifications
+
+* When another user has finished their move and it is your turn, you are notified.
+* Another user challenges you for a game.
+
+## 3 - User statistics
+
+* number of played games
+* player level
+
+## 4 - Favourite users
+
+* save users, you like to play with
+
+## 5 - Multiplayer support
+
+* persistent game state (i.e. game state json dump)
+
+## 6 - ?

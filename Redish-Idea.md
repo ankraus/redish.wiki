@@ -42,7 +42,7 @@ Users log into redish with email and password. They need to choose a username.
 ## 2 - Notifications
 
 * When another user has finished their move and it is your turn, you are notified.
-* Another user challenges you for a game.
+* Get notified when another user challenges you for a game.
 
 ## 3 - User statistics
 
@@ -57,4 +57,7 @@ Users log into redish with email and password. They need to choose a username.
 
 * persistent game state (i.e. game state json dump)
 
-## 6 - ?
+## 6 - Game API
+
+* one API in frontend for game developers, that provides all functionalities needed for developing a game
+* allows for easy adding of games

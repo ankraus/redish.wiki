@@ -7,9 +7,18 @@
 
 | Layer | Framework/Library |
 | - | - |
+| Game Engine | ? |
 | Frontend | ? |
-| Backend | nest.js |
+| Server-Client-Communication | RESTful API, Websockets |
+| Backend | NestJs |
+| Backend-DB-Connection | built-in (NestJS) |
 | Database | ? |
+
+Suggestions:
+* Game Engine: [p5js](https://p5js.org/), [D3.js](https://d3js.org/), [two.js](https://two.js.org/), [pts.js](https://ptsjs.org/), [Zdog](https://zzz.dog/)
+* Server-Client-Communication: OpenAPI (NestJS)
+* Frontend: React, Svelte, Vue, Angular
+* Database: Postgres, Oracle, MySQL, ?
 
 # UI
 

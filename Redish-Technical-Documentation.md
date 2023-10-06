@@ -3,6 +3,14 @@
 * single page web application
 * mobile first
 
+# Stack
+
+| Layer | Framework/Library |
+| - | - |
+| Frontend | ? |
+| Backend | nest.js |
+| Database | ? |
+
 # UI
 
 ## Supported clients

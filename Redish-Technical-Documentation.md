@@ -9,7 +9,7 @@
 | - | - |
 | Game Engine | ? |
 | Frontend | ? |
-| Server-Client-Communication | Swagger (RESTful API), Websockets |
+| Server-Client-Communication | OpenAPI/Swagger (RESTful API), Websockets |
 | Backend | NestJs |
 | Backend-DB-Connection | ? |
 | Database | ? |

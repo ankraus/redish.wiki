@@ -11,7 +11,7 @@
 | Frontend | ? |
 | Server-Client-Communication | Swagger (RESTful API), Websockets |
 | Backend | NestJs |
-| Backend-DB-Connection | built-in (NestJS) |
+| Backend-DB-Connection | ? |
 | Database | ? |
 
 Suggestions:
